@@ -1,0 +1,13 @@
+Aurelia Storm · DE.DONG
+This compilation contains works with different terms. Notices apply only to the components they cover.
+The included MIT notices and upstream copyright lines remain intact. No blanket MIT or CC0 grant is made.
+The Bough Flora notice accompanies its resource pack. The Arbor MIT notice applies only to the corresponding work.
+Veld and Sylva use the project's underlying rights for vegetation and derived surfaces and do not grant separate commercial resale rights.
+Joinery, JoineryDetails, Grove, Grove MAX, Tidelets and Field Wake retain their applicable component rights.
+Selected historical source textures are from Poly Haven (CC0, https://polyhaven.com/license). This applies to those inputs only.
+Fabric API, Iris and Sodium are separate dependencies downloaded from their publishers through the pack index.
+Minecraft, the runtime and the loader are supplied separately. All names and trademarks belong to their respective owners.
+
+本合辑按组件保留署名和各自许可。整套不统一授予 MIT 或 CC0。历史 Poly Haven 实拍输入的 CC0 仅限对应素材。
+Veld 与 Sylva 沿用项目已有授权，未另行授权第三方商业转售。各模块、美术与环境音效的权利归相应权利人。
+本作品为玩家项目，与 Mojang 及 Microsoft 无官方关系，未经其批准。
