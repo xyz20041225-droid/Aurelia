@@ -21,8 +21,6 @@ Open **Releases** on the repository home page. Use the **Assets** section of the
 
 ![Previous Storm edition, thunderstorm test](Showcase/storm-01.png)
 
-[Previous release · Storm + TreeFall 1.3.7](https://github.com/xyz20041225-droid/Aurelia/releases/tag/r13h4b-thicket.1)
-
 ## English
 
 **Creek** uses Fabric Loader 0.20.1. The launcher downloads Fabric API 0.170.1, Iris 1.12.5 and Sodium 0.9.4 as specified in the pack index. If the shader or selected packs do not activate, see Aurelia/START.txt in the imported instance. Begin at HIGH. Lowering shader quality leaves high-resolution textures loaded. Creek starts with the independent ULTRA physics preset.
